@@ -19,10 +19,16 @@
 
   },
   {
-    "name": "Jeu iOS Flash - juin 2024 à maintenant",
+    "name": "Jeu iOS Flash - juin 2024 - juin 2026",
     "tags": ["jeu", "Swift", "arcade"],
     "pdf_name": "assets/docs/FLASH_details.pdf",
     "preview_image": "assets/images/FLASH_preview.png"
 
+  },
+  {
+    "name": "Sylva - Tree Puzzle - Juin 2026 - ???",
+    "tags": ["jeu", "Swift", "Kotlin", "Java", "PostgreSQL"],
+    "pdf_name": "assets/docs/SYLVA_details.pdf",
+    "preview_image": "assets/images/SYLVA_preview.png"
   }
 ]
