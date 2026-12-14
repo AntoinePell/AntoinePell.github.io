@@ -4,6 +4,17 @@
       <h1>Bienvenue sur mon portfolio</h1>
       <p>Je suis Antoine Pellissier, ingénieur passionné par le développement informatique.</p>
       <p>Le portfolio est toujours en construction, d'autres projets sont à venir.</p>
+      <a class="projects-button" routerLink="/projects">Voir mes projets</a>
+
+      <section class="featured-project" aria-labelledby="sylva-title">
+        <p class="featured-label">Projet à découvrir</p>
+        <h2 id="sylva-title">SYLVA — Tree Puzzle</h2>
+        <p>Un jeu de réflexion et de physique sur iOS et Android : faites grandir votre arbre pour relever les défis.</p>
+        <a class="sylva-link" routerLink="/projects" [queryParams]="{ project: 'sylva' }">
+          Découvrir le projet SYLVA <span aria-hidden="true">→</span>
+        </a>
+      </section>
+
       <p>N'hésitez pas à me contacter :</p>
       <p>antoine.pellissier0&#64;gmail.com</p>
       <p>+33 7 87 90 56 47</p>

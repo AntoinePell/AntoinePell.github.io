@@ -12,7 +12,7 @@
   <div class="details" *ngIf="selectedProject">
     <app-project-detail 
       [project]="selectedProject"
-      (close)="selectedProject = null">
+      (close)="closeProject()">
     </app-project-detail>
   </div>
 </div>
